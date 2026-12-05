@@ -73,18 +73,6 @@ I enjoy working with datasets, solving analytical problems, building interactive
 ## 🏆 Achievements
 
 - 🥇 Secured First Prize in Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
-- 💡 Practicing logical reasoning, algorithmic thinking, and programming problem-solving.
-- 📚 Continuously developing my data analytics and business intelligence skills through hands-on projects.
-
----
-
-## 📈 What I'm Currently Learning
-
-- Advanced SQL queries, CTEs, and window functions.
-- Power BI data modeling and DAX measures.
-- Python and PySpark for data analysis.
-- Azure Databricks and scalable data processing.
-- Business-focused storytelling with data and dashboards.
 
 ---
 
