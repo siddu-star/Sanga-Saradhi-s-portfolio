@@ -75,8 +75,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 \<p align="center">
 &#x20; \<img src="Screenshot 2026-12-05 165118.png" width="85%" alt="Olist Dashboard Overview"/>
-&#x20; \<img src="screenshots/olist-dashboard-2.png" width="85%" alt="Olist Sales Analysis"/>
-&#x20; \<img src="screenshots/olist-dashboard-3.png" width="85%" alt="Olist Customer Analysis"/>
+&#x20; \<img src="Screenshot 2026-12-05 165205.png" width="85%" alt="Olist Sales Analysis"/>
 \</p>
 
 🔗 [**View Repository**](https://github.com/siddu-star/Sanga-Saradhi-s-portfolio/blob/main/olive2.pbix)
