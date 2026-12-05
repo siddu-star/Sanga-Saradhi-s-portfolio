@@ -51,7 +51,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 &#x20; \<img src="Screenshot 2026-12-05 164751.png
 " width="85%" alt="Retail Dashboard Overview"/>
 &#x20; \<img src="Screenshot 2026-12-05 164838.png" width="85%" alt="Retail Dashboard Analysis"/>
-&#x20; \<img src="Screenshot 2026-12-05 164902.png" width="85%" alt="Retail Dashboard Insights"/>
+&#x20; \<img src="Screenshot 2026-12-05 164838.png" width="85%" alt="Retail Dashboard Insights"/>
 &#x20; \<img src="Screenshot 2026-12-05 164926.png" width="85%" alt="Retail Dashboard Insights"/>
 \</p>
 
