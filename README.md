@@ -85,10 +85,4 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 I'm open to entry-level opportunities, internships, and projects related to Data Analytics and Business Intelligence.
 
----
-
-### 💬 My Goal
-
-*To transform data into actionable insights and help organizations make better, data-driven decisions.*
-
 Thanks for visiting my profile! ⭐
