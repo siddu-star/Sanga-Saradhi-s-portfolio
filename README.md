@@ -16,10 +16,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 - 📊 Interested in Data Analytics, Business Intelligence, and Data Visualization.
 - 🗄️ Experienced in practicing SQL for data cleaning, transformation, and analysis.
 - 📈 Building interactive dashboards using Power BI, DAX, and Power Query.
-- 🐍 Exploring Python, PySpark, and Apache Spark for data processing.
-- ☁️ Learning Azure Databricks and the Bronze, Silver, and Gold data architecture.
-- 🎯 Career goal: To become a skilled Data Analyst and solve real-world business problems using data.
-
+- Using Python, PySpark, and Apache Spark for data processing.
 ---
 
 ## 🛠️ Technical Skills
@@ -72,7 +69,8 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 ## 🏆 Achievements
 
-- 🥇 Secured First Prize in Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
+- 🥇 Winner in Coding in any Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
+- 🥇 Winner in Coding contest, conducted by department of AI/ML.
 
 ---
 
