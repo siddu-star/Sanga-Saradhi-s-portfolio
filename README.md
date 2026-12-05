@@ -1,6 +1,6 @@
 # Hi, I'm Sanga Saradhi 👋
 
-### Aspiring Data Analyst | SQL | Power BI | Python | Azure Databricks
+### Data Analyst | SQL | Power BI | Python | Azure Databricks
 
 I'm a Computer Science and Engineering graduate passionate about transforming raw data into meaningful insights that support business decision-making.
 
