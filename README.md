@@ -74,7 +74,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 #### 📸 Project Screenshots
 
 \<p align="center">
-&#x20; \<img src="screenshots/olist-dashboard-1.png" width="85%" alt="Olist Dashboard Overview"/>
+&#x20; \<img src="Screenshot 2026-12-05 165118.png" width="85%" alt="Olist Dashboard Overview"/>
 &#x20; \<img src="screenshots/olist-dashboard-2.png" width="85%" alt="Olist Sales Analysis"/>
 &#x20; \<img src="screenshots/olist-dashboard-3.png" width="85%" alt="Olist Customer Analysis"/>
 \</p>
