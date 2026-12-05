@@ -93,7 +93,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 #### 📸 Project Screenshots
 
-\<p align="center">   \<img src="screenshots/superstore-dashboard-1.png" width="85%" alt="Superstore Dashboard Overview"/>   \<img src="screenshots/superstore-dashboard-2.png" width="85%" alt="Superstore Sales Analysis"/>   \<img src="screenshots/superstore-dashboard-3.png" width="85%" alt="Superstore Profit Analysis"/> \</p>
+\<p align="center">   \<img src="Screenshot 2026-12-05 165509.png" width="85%" alt="Superstore Dashboard Overview"/>   \<img src="screenshots/superstore-dashboard-2.png" width="85%" alt="Superstore Sales Analysis"/>   \<img src="screenshots/superstore-dashboard-3.png" width="85%" alt="Superstore Profit Analysis"/> \</p>
 
 🔗 [**View Repository**](https://github.com/siddu-star/Sanga-Saradhi-s-portfolio/blob/a3590f1b021dc75777e5b6a55e036d7f2642380d/SuperStore.pbix)
 
