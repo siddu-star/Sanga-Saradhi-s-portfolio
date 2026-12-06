@@ -4,9 +4,6 @@
 ### Data Analyst | SQL | Power BI | Python | Azure Databricks
 
 I'm a Computer Science and Engineering graduate passionate about transforming raw data into meaningful insights that support business decision-making.
-
-I enjoy working with datasets, solving analytical problems, building interactive dashboards, and discovering patterns that help businesses understand their performance.
-
 ---
 
 ## 👨‍💻 About Me
