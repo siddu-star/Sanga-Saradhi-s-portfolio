@@ -1,3 +1,4 @@
+
 # Hi, I'm Sanga Saradhi 👋
 
 ### Data Analyst | SQL | Power BI | Python | Azure Databricks
@@ -5,8 +6,6 @@
 I'm a Computer Science and Engineering graduate passionate about transforming raw data into meaningful insights that support business decision-making.
 
 I enjoy working with datasets, solving analytical problems, building interactive dashboards, and discovering patterns that help businesses understand their performance.
-
-🏆 **Achievement:** First Prize in Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
 
 ---
 
@@ -22,15 +21,15 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 ## 🛠️ Technical Skills
 
-| Category              | Skills                                                       |
-| --------------------- | ------------------------------------------------------------ |
-| Querying & Databases  | SQL, Microsoft SQL Server (MSSQL)                            |
-| Business Intelligence | Power BI, DAX, Power Query                                   |
-| Data Analytics        | Data Cleaning, Exploratory Data Analysis (EDA), KPI Analysis |
-| Programming           | Python, C#                                                   |
-| Big Data & Cloud      | Azure Databricks, Spark SQL, PySpark, Delta Lake             |
-| Data Modeling         | Fact Tables, Dimension Tables, Relational Modeling           |
-| Tools                 | Microsoft Excel, Git, GitHub                                 |
+| Category | Skills |
+|---|---|
+| Querying & Databases | SQL, Microsoft SQL Server (MSSQL) |
+| Business Intelligence | Power BI, DAX, Power Query |
+| Data Analytics | Data Cleaning, EDA, KPI Analysis |
+| Programming | Python, C# |
+| Big Data & Cloud | Azure Databricks, Spark SQL, PySpark, Delta Lake |
+| Data Modeling | Fact Tables, Dimension Tables, Relational Modeling |
+| Tools | Microsoft Excel, Git, GitHub |
 
 ---
 
@@ -47,19 +46,14 @@ I enjoy working with datasets, solving analytical problems, building interactive
 
 #### 📸 Project Screenshots
 
-\<p align="center">
-Screenshot 2026-12-05 164751.png
-" width="85%" alt="Retail Dashboard Overview"/>
-&#x20; \<img src="Sanga-Saradhi-s-portfolio
-Screenshot 2026-12-05 164838.png
-Screenshot 2026-12-05 164838.png
-Screenshot 2026-12-05 164902.png
-Screenshot 2026-12-05 164926.png
-" width="85%" alt="Retail Dashboard Insights"/>
+<p align="center">
+  <img src="Screenshot%202026-12-05%20164751.png" width="85%" alt="Retail Dashboard Overview"/>
+  <img src="Screenshot%202026-12-05%20164838.png" width="85%" alt="Retail Dashboard Insights"/>
+  <img src="Screenshot%202026-12-05%20164902.png" width="85%" alt="Retail Dashboard Analysis"/>
+  <img src="Screenshot%202026-12-05%20164926.png" width="85%" alt="Retail Dashboard Details"/>
+</p>
 
-\</p>
-
-🔗 [**View Repository**](https://github.com/siddu-star/Sanga-Saradhi-s-portfolio/blob/36dd532f56aa0c8b1b1745fba2256311114051cc/RETAIL%20PERFORMANCE.pbix)
+🔗 [**View Repository**](RETAIL%20PERFORMANCE.pbix)
 
 ---
 
@@ -74,12 +68,12 @@ Screenshot 2026-12-05 164926.png
 
 #### 📸 Project Screenshots
 
-\<p align="center">
-&#x20; \<img src="Screenshot 2026-12-05 165118.png" width="85%" alt="Olist Dashboard Overview"/>
-&#x20; \<img src="Screenshot 2026-12-05 165205.png" width="85%" alt="Olist Sales Analysis"/>
-\</p>
+<p align="center">
+  <img src="Screenshot%202026-12-05%20165118.png" width="85%" alt="Olist Dashboard Overview"/>
+  <img src="Screenshot%202026-12-05%20165205.png" width="85%" alt="Olist Sales Analysis"/>
+</p>
 
-🔗 [**View Repository**](https://github.com/siddu-star/Sanga-Saradhi-s-portfolio/blob/main/olive2.pbix)
+🔗 [**View Repository**](olive2.pbix)
 
 ---
 
@@ -94,15 +88,19 @@ Screenshot 2026-12-05 164926.png
 
 #### 📸 Project Screenshots
 
-\<p align="center">   \<img src="Screenshot 2026-12-05 165509.png" width="85%" alt="Superstore Dashboard Overview"/>   \<img src="Screenshot 2026-12-05 165550.png" width="85%" alt="Superstore Sales Analysis"/>   \<img src="Screenshot 2026-12-05 165618.png" width="85%" alt="Superstore Profit Analysis"/> \</p>
+<p align="center">
+  <img src="Screenshot%202026-12-05%20165509.png" width="85%" alt="Superstore Dashboard Overview"/>
+  <img src="Screenshot%202026-12-05%20165550.png" width="85%" alt="Superstore Sales Analysis"/>
+  <img src="Screenshot%202026-12-05%20165618.png" width="85%" alt="Superstore Profit Analysis"/>
+</p>
 
-🔗 [**View Repository**](https://github.com/siddu-star/Sanga-Saradhi-s-portfolio/blob/a3590f1b021dc75777e5b6a55e036d7f2642380d/SuperStore.pbix)
+🔗 [**View Repository**](SuperStore.pbix)
 
 ---
 
 ## 🏆 Achievements
 
-- 🥇 Winner in Coding in any Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
+- 🥇 First Prize in Programming Language at TECH FEST-2K26, a National-Level Technical Symposium.
 - 🥇 Winner in Coding Contest, conducted by the Department of AI/ML.
 
 ---
@@ -110,9 +108,9 @@ Screenshot 2026-12-05 164926.png
 ## 🤝 Let's Connect
 
 - **GitHub:** [siddu-star](https://github.com/siddu-star)
-- **LinkedIn:** [Your LinkedIn Profile URL]
-- **Email:** [post.siddu@gmail.com](mailto\:post.siddu@gmail.com)
-- **Secondary Email:** [codingspace07@gmail.com](mailto\:codingspace07@gmail.com)
+- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **Email:** [post.siddu@gmail.com](mailto:post.siddu@gmail.com)
+- **Secondary Email:** [codingspace07@gmail.com](mailto:codingspace07@gmail.com)
 
 I'm open to entry-level opportunities, internships, and projects related to Data Analytics and Business Intelligence.
 
