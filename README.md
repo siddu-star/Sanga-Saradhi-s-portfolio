@@ -111,7 +111,7 @@ I enjoy working with datasets, solving analytical problems, building interactive
 - **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
 - **Email:** [post.siddu@gmail.com](mailto:post.siddu@gmail.com)
 - **Secondary Email:** [codingspace07@gmail.com](mailto:codingspace07@gmail.com)
-
+- **Professional Email:**  [sangasaradhi.ivoice@gmail.com](mailto:sangasaradhi.ivoice@gmail.com)
 I'm open to entry-level opportunities, internships, and projects related to Data Analytics and Business Intelligence.
 
 Thanks for visiting my profile! ⭐
